@@ -4,6 +4,10 @@
   "skill": "https://craftsellergear.com/SKILL.md",
   "license": "CC BY 4.0",
   "counts": {"devices": 12, "cases": 8},
+  "files": {
+    "devices": "data/devices.json",
+    "cases": "data/cases.json"
+  },
   "endpoints": {
     "devices": "https://craftsellergear.com/api/v1/devices",
     "cases": "https://craftsellergear.com/api/v1/cases",
