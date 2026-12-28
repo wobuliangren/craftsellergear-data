@@ -1,0 +1,14 @@
+{
+  "name": "craftsellergear-data",
+  "site": "https://craftsellergear.com",
+  "skill": "https://craftsellergear.com/SKILL.md",
+  "license": "CC BY 4.0",
+  "counts": {"devices": 12, "cases": 8},
+  "endpoints": {
+    "devices": "https://craftsellergear.com/api/v1/devices",
+    "cases": "https://craftsellergear.com/api/v1/cases",
+    "calc": "https://craftsellergear.com/api/v1/calc",
+    "openapi": "https://craftsellergear.com/api/v1/openapi.json",
+    "mcp": "https://craftsellergear.com/api/mcp"
+  }
+}
