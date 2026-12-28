@@ -1,0 +1,1527 @@
+{
+  "devices": [
+    {
+      "id": "epson-ecotank-et-2800",
+      "brand": "Epson",
+      "model": "EcoTank ET-2800",
+      "category": "printer",
+      "us_sku_or_variant": "C11CJ66202 (white; black variant also listed)",
+      "status": "Current at Epson US store when checked 2026-12-24; some retailers list it as no longer available",
+      "aliases": [
+        "ET-2800",
+        "EcoTank ET2800"
+      ],
+      "specs": {
+        "max_media": "8.5 in wide; user-definable up to 8.5 x 47.2 in; Letter/A4/Legal sticker sheets fit",
+        "printable_or_cut_area": "Letter-size sheets print in full width class; exact printable margins for sticker layouts were not verified from an official margin table — keep artwork inside your cutter's registration area",
+        "registration_marks": "Not applicable — printer only; the cutter reads the marks",
+        "materials": [
+          "Inkjet sticker paper/vinyl sheets (third-party media; Epson lists plain, matte and glossy photo paper types)",
+          "Not for laser-only media"
+        ],
+        "ink_or_consumable": "Epson 522 bottles, rated up to 4,500 black / 7,500 color ISO pages per bottle set. Estimate (not measured): ink is a small share of per-sticker cost at tank prices; the sheet itself dominates — use your sheet quote in the calculator",
+        "throughput_notes": "Rated 10 ISO ppm black / 5 ISO ppm color; sticker sheets at photo quality run slower — exact sticker throughput not verified",
+        "labor_time_notes": "Estimate (not measured): hands-on time is loading, drying/handling and moving sheets to the cutter; the site worked example uses 1.0–2.4 min per finished sticker for the whole separate route, not this printer alone",
+        "waste_notes": "Estimate (not measured): site worked example assumes 15% waste for the separate route; your misprint and registration-failure rate will differ"
+      },
+      "price": {
+        "amount_usd": 239.99,
+        "merchant": "Epson US store",
+        "config": "Printer with ink bottles in box",
+        "promo": false,
+        "source_date": "2026-12-18",
+        "reviewed_date": "2026-12-24",
+        "url": "https://epson.com/search?text=EcoTank+ET-2800"
+      },
+      "compatibility": [
+        {
+          "relation": "Print step before a registration-mark cutter (Cricut Print Then Cut / Silhouette Print & Cut)",
+          "evidence_level": "third-party",
+          "source": "Cricut states Print Then Cut works with a home inkjet printer; no maker certifies this specific pairing"
+        },
+        {
+          "relation": "Waterproof finished stickers",
+          "evidence_level": "unknown",
+          "source": "Depends on sheet + laminate; dye ink alone is not verified waterproof"
+        }
+      ],
+      "fit": {
+        "who_for": "A first sticker printer for Letter sheets where cheap bottle ink matters more than speed or duplex",
+        "who_not": "Do not buy if you need automatic two-sided printing, a document feeder, Ethernet, or tabloid sheets",
+        "limits": [
+          "100-sheet rear tray only",
+          "Manual two-sided printing",
+          "Slow color rating (5 ISO ppm)",
+          "Older model — a newer ET-2900 exists; compare before paying list price"
+        ],
+        "solves": [
+          "Cartridge cost anxiety: refillable tanks with high rated yield",
+          "Letter sticker sheets for a separate cutter"
+        ]
+      },
+      "alternatives": [
+        "canon-pixma-g3270",
+        "epson-ecotank-et-3850"
+      ],
+      "related_articles": [
+        "/printer-cutter-buying",
+        "/sticker-materials",
+        "/100-units"
+      ],
+      "sources": [
+        {
+          "label": "Epson US store search listing (price)",
+          "url": "https://epson.com/search?text=EcoTank+ET-2800",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "status"
+          ]
+        },
+        {
+          "label": "ET-2800 vs ET-3850 comparison (specs, Dec 2026 prices)",
+          "url": "https://theprinterreview.com/comparisons/epson-et-2800-vs-epson-et-3850",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs.max_media",
+            "ink_or_consumable",
+            "status"
+          ]
+        },
+        {
+          "label": "ChannelOnline ET-2800 listing (SKU, media sizes)",
+          "url": "https://global.channelonline.com/unitek2/previewstore/Products/overview/M022704638",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "us_sku_or_variant",
+            "specs.max_media"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "epson-ecotank-et-3850",
+      "brand": "Epson",
+      "model": "EcoTank ET-3850",
+      "category": "printer",
+      "us_sku_or_variant": null,
+      "status": "Discontinued at Epson when checked 2026-12-24; Epson names the ET-3950 as replacement. New units, if any, are third-party stock",
+      "aliases": [
+        "ET-3850"
+      ],
+      "specs": {
+        "max_media": "8.5 in wide, up to 8.5 x 47.2 in; Letter/A4/Legal",
+        "printable_or_cut_area": "Exact printable margins for sticker layouts not verified",
+        "registration_marks": "Not applicable — printer only",
+        "materials": [
+          "Inkjet sticker sheets (third-party media)",
+          "Plain/matte/glossy papers per Epson spec sheet"
+        ],
+        "ink_or_consumable": "Epson 502 bottles, rated 7,500 black / 6,000 color pages on this model. Estimate (not measured): per-page ink cost is low; sheet cost dominates sticker unit cost",
+        "throughput_notes": "Rated 15.5 ISO ppm black / 8.5 color; 250-sheet front tray, 30-sheet ADF, auto duplex",
+        "labor_time_notes": "Estimate (not measured): front tray reduces reload handling vs rear-feed models; no measured sticker labor time",
+        "waste_notes": "Estimate (not measured): use your own waste rate; site example assumes 15% for the separate route"
+      },
+      "price": null,
+      "compatibility": [
+        {
+          "relation": "Print step before a registration-mark cutter",
+          "evidence_level": "third-party",
+          "source": "Generic home-inkjet Print Then Cut support; specific pairing not maker-certified"
+        },
+        {
+          "relation": "Replacement model ET-3950 uses the same 502 bottle family",
+          "evidence_level": "third-party",
+          "source": "Comparison reporting Epson pages, Dec 2026"
+        }
+      ],
+      "fit": {
+        "who_for": "Only if you already own one, or find verified new stock below the replacement's price — the feature set (front tray, ADF, Ethernet, duplex) suits a busier desk",
+        "who_not": "Do not buy at a markup from a third-party seller when the current replacement is sold by Epson; do not buy expecting a rear specialty feed — there is none",
+        "limits": [
+          "Discontinued — no Epson price when checked",
+          "No rear feed for thick specialty media",
+          "Price not verified, so no price is shown"
+        ],
+        "solves": [
+          "Faster rated color speed and a 250-sheet tray vs entry EcoTanks",
+          "Ethernet + auto duplex for a shared home office"
+        ]
+      },
+      "alternatives": [
+        "epson-ecotank-et-2800",
+        "canon-pixma-g3270"
+      ],
+      "related_articles": [
+        "/printer-cutter-buying",
+        "/sticker-materials"
+      ],
+      "sources": [
+        {
+          "label": "Is the ET-3850 good? Discontinued status and specs",
+          "url": "https://theprinterreview.com/guides/is-epson-et-3850-good",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "status",
+            "specs",
+            "price"
+          ]
+        },
+        {
+          "label": "Epson ET-3850 specification sheet (official PDF)",
+          "url": "https://mediaserver.goepson.com/ImConvServlet/imconv/83c6b29fe8d05ccd0c85c0896e0f149a5b40d70d/original",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs.max_media",
+            "throughput_notes"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "canon-pixma-ts7720",
+      "brand": "Canon",
+      "model": "PIXMA TS7720",
+      "category": "printer",
+      "us_sku_or_variant": "6256C002",
+      "status": "Current at Canon USA when checked 2026-12-24",
+      "aliases": [
+        "TS7720"
+      ],
+      "specs": {
+        "max_media": "Legal/A4 class; media sizes include Letter, Legal, 5 x 7, 4 x 6; borderless photo sizes listed up to Letter",
+        "printable_or_cut_area": "Exact printable margins for sticker layouts not verified; borderless is a photo-paper feature, not a sticker-sheet guarantee",
+        "registration_marks": "Not applicable — printer only",
+        "materials": [
+          "Inkjet sticker sheets (third-party media)",
+          "Photo paper, envelopes, banners per Canon"
+        ],
+        "ink_or_consumable": "Two FINE cartridges (PG-285 pigment black + CL-286 color), about 180 pages approximate yield each per retailer spec. Estimate (not measured): cartridge ink makes per-sheet ink cost far higher than tank models at volume — cost it before committing",
+        "throughput_notes": "Rated approx. 15 ipm black / 10 ipm color (ESAT); 100-sheet cassette + 100-sheet rear tray, auto duplex",
+        "labor_time_notes": "Estimate (not measured): two paper sources cut reload handling; cartridge swaps add interruptions at volume",
+        "waste_notes": "Estimate (not measured): no measured waste rate; site example assumes 15% for the separate route"
+      },
+      "price": {
+        "amount_usd": 99.99,
+        "merchant": "Canon USA",
+        "config": "Printer, white",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.usa.canon.com/shop/p/pixma-ts7720"
+      },
+      "compatibility": [
+        {
+          "relation": "Print step before a registration-mark cutter",
+          "evidence_level": "third-party",
+          "source": "Generic home-inkjet Print Then Cut support; specific pairing not maker-certified"
+        },
+        {
+          "relation": "High-volume sticker production on cartridges",
+          "evidence_level": "unknown",
+          "source": "No verified cost-per-sheet for sticker coverage; yield figures are document-based"
+        }
+      ],
+      "fit": {
+        "who_for": "Low upfront cost, two paper sources and faster rated speed for light sticker volume plus home printing",
+        "who_not": "Do not buy as a high-volume sticker printer without costing cartridges; do not buy if you want tank ink economics",
+        "limits": [
+          "Cartridge ink, ~180-page approximate yield",
+          "Cheap hardware, expensive ink is the trade",
+          "Promo price when checked — list was higher at retailers"
+        ],
+        "solves": [
+          "Lowest entry price in this printer set when on promotion",
+          "Rear tray for specialty sheets plus a front cassette"
+        ]
+      },
+      "alternatives": [
+        "canon-pixma-g3270",
+        "epson-ecotank-et-2800"
+      ],
+      "related_articles": [
+        "/printer-cutter-buying",
+        "/sticker-pricing"
+      ],
+      "sources": [
+        {
+          "label": "Canon USA PIXMA TS7720 product page (official)",
+          "url": "https://www.usa.canon.com/shop/p/pixma-ts7720",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "throughput_notes"
+          ]
+        },
+        {
+          "label": "Best Buy TS7720 listing (model number, cartridge yield)",
+          "url": "https://www.bestbuy.com/product/canon-pixma-ts7720-wireless-all-in-one-inkjet-printer-white/J7C86SQ7V2/sku/6561810?ref=166_625&loc=SOC_MDF_ASC_1692337_120243210267460259_FY27_None_PI_CAN_10006792_OG_PDSOC_MULTI_META_CVR_Socialplus_MDF_NA_May2026_Facebook_Mobile_Feed&media_type=image",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "us_sku_or_variant",
+            "ink_or_consumable"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "canon-pixma-g3270",
+      "brand": "Canon",
+      "model": "PIXMA G3270 MegaTank",
+      "category": "printer",
+      "us_sku_or_variant": "5805C002 (black)",
+      "status": "Current when checked 2026-12-24",
+      "aliases": [
+        "G3270",
+        "PIXMA MegaTank G3270"
+      ],
+      "specs": {
+        "max_media": "Up to 8.5 x 47.2 in custom; Letter/Legal/A4; rear tray 100 sheets",
+        "printable_or_cut_area": "Borderless photos up to 8.5 x 11 in per Canon; exact sticker-layout margins not verified",
+        "registration_marks": "Not applicable — printer only",
+        "materials": [
+          "Inkjet sticker sheets (third-party media)",
+          "Photo paper, envelopes, banners per Canon"
+        ],
+        "ink_or_consumable": "Canon GI-21 bottles (pigment black + dye colors), rated up to 6,000 black / 7,700 color pages per set. Estimate (not measured): ink per sticker sheet is small vs sheet cost at tank prices",
+        "throughput_notes": "Rated approx. 11 ipm black / 6 ipm color; single-sided printing only; monthly duty cycle up to 3,000 pages",
+        "labor_time_notes": "Estimate (not measured): rear tray only; manual duplex adds handling for two-sided work",
+        "waste_notes": "Estimate (not measured): no measured waste rate; site example assumes 15%"
+      },
+      "price": {
+        "amount_usd": 199,
+        "merchant": "Adorama",
+        "config": "Printer, black, ink set in box",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.adorama.com/canon-pixma-g3270-wireless-megatank-all-in-one-printer/p/ca5805c002"
+      },
+      "compatibility": [
+        {
+          "relation": "Print step before a registration-mark cutter",
+          "evidence_level": "third-party",
+          "source": "Generic home-inkjet Print Then Cut support; specific pairing not maker-certified"
+        },
+        {
+          "relation": "Pigment black for crisp text/labels",
+          "evidence_level": "official",
+          "source": "Canon describes pigment black + dye color hybrid system"
+        }
+      ],
+      "fit": {
+        "who_for": "Tank-ink sticker printing with pigment black, if you do not need duplex or a front cassette",
+        "who_not": "Do not buy if you need automatic two-sided printing, Ethernet, or a document feeder",
+        "limits": [
+          "Single-sided printing only",
+          "Rear tray only, 100 sheets",
+          "Small 1.35 in display"
+        ],
+        "solves": [
+          "MegaTank ink economics vs cartridge models",
+          "Pigment black text on labels and packaging inserts"
+        ]
+      },
+      "alternatives": [
+        "epson-ecotank-et-2800",
+        "hp-smart-tank-5101"
+      ],
+      "related_articles": [
+        "/printer-cutter-buying",
+        "/sticker-materials"
+      ],
+      "sources": [
+        {
+          "label": "Canon Canada G3270 page (official specs)",
+          "url": "https://shop.canon.ca/en_ca/p/pixma-megatank-g3270-wireless-all-in-one-printer-black",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs",
+            "ink_or_consumable",
+            "throughput_notes"
+          ]
+        },
+        {
+          "label": "Adorama G3270 listing (US price, SKU)",
+          "url": "https://www.adorama.com/canon-pixma-g3270-wireless-megatank-all-in-one-printer/p/ca5805c002",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "us_sku_or_variant"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "hp-smart-tank-5101",
+      "brand": "HP",
+      "model": "Smart Tank 5101",
+      "category": "printer",
+      "us_sku_or_variant": "1F3Y0A#B1H",
+      "status": "Not sold on HP's US store when checked 2026-12-24 (page shows not available / out of stock); HP sells the same-spec Smart Tank 5100 instead",
+      "aliases": [
+        "Smart Tank 5101",
+        "5101"
+      ],
+      "specs": {
+        "max_media": "Maximum print area 216 x 355 mm (about 8.5 x 14 in, Legal class); 100-sheet input tray",
+        "printable_or_cut_area": "Exact sticker-layout margins not verified",
+        "registration_marks": "Not applicable — printer only",
+        "materials": [
+          "Inkjet sticker sheets (third-party media)",
+          "Plain/photo media per HP"
+        ],
+        "ink_or_consumable": "HP 32XL black + HP 31 color bottles; inbox ink rated about 6,000 black / 6,000 color pages. Estimate (not measured): tank ink cost per sheet is small vs sheet cost",
+        "throughput_notes": "Rated up to 12 ppm black / 5 ppm color ISO; manual two-sided; recommended 400–800 pages/month",
+        "labor_time_notes": "Estimate (not measured): replaceable printheads can cut downtime vs fixed-head tanks; no measured sticker labor time",
+        "waste_notes": "Estimate (not measured): no measured waste rate; site example assumes 15%"
+      },
+      "price": null,
+      "compatibility": [
+        {
+          "relation": "Print step before a registration-mark cutter",
+          "evidence_level": "third-party",
+          "source": "Generic home-inkjet Print Then Cut support; specific pairing not maker-certified"
+        },
+        {
+          "relation": "Same-spec successor Smart Tank 5100 sold by HP",
+          "evidence_level": "third-party",
+          "source": "Dec 2026 comparison of HP pages; verify current HP listing before buying"
+        }
+      ],
+      "fit": {
+        "who_for": "Existing owners, or buyers who find the current 5100 at a good price and want replaceable printheads",
+        "who_not": "Do not pay a scarcity markup for the 5101 badge; do not buy if you need auto duplex, Ethernet or an ADF",
+        "limits": [
+          "5101 not available from HP US when checked — no price shown",
+          "Manual two-sided printing",
+          "2.4 GHz Wi-Fi only per spec reporting"
+        ],
+        "solves": [
+          "Tank ink with user-replaceable printheads",
+          "Legal-class print area in a compact tank printer"
+        ]
+      },
+      "alternatives": [
+        "canon-pixma-g3270",
+        "epson-ecotank-et-2800"
+      ],
+      "related_articles": [
+        "/printer-cutter-buying",
+        "/sticker-materials"
+      ],
+      "sources": [
+        {
+          "label": "HP US Smart Tank 5101 page (official specs, availability)",
+          "url": "https://www.hp.com/us-en/shop/pdp/hp-smart-tank-5101-all-in-one-printer?bvstate=pg%3A3%2Fct%3Aq",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "status",
+            "specs",
+            "us_sku_or_variant"
+          ]
+        },
+        {
+          "label": "HP Smart Tank 5101 review / 5100 successor note",
+          "url": "https://theprinterreview.com/reviews/hp-smart-tank-5101-review",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "status",
+            "ink_or_consumable",
+            "throughput_notes"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "cricut-explore-4",
+      "brand": "Cricut",
+      "model": "Explore 4",
+      "category": "cutter",
+      "us_sku_or_variant": "2011073 (new, retail); 2012871 (Certified Refurbished at Cricut)",
+      "status": "No longer sold new by Cricut when checked 2026-12-24; Cricut sells Certified Refurbished, and new stock may remain at retailers. A newer Explore 5 exists",
+      "aliases": [
+        "Explore 4"
+      ],
+      "specs": {
+        "max_media": "12 in class: 12 x 12 / 12 x 24 in mats; Smart Materials rolls",
+        "printable_or_cut_area": "Max cut 11.5 x 23.5 in on a 12 x 24 mat; 11.7 in x 12 ft with Smart Materials. Print Then Cut up to about 15.9 x 9.9 in on tabloid (third-party reporting of Cricut limits); Letter Print Then Cut area not verified in sources read",
+        "registration_marks": "Print Then Cut sensor marks printed by your inkjet; works on white and colored materials per reporting",
+        "materials": [
+          "100+ materials per Cricut: vinyl, iron-on, cardstock, sticker sheets",
+          "Deep-Point Blade materials up to 1.5 mm"
+        ],
+        "ink_or_consumable": "Blades, mats and Smart Materials are the consumables; no ink. Estimate (not measured): mat/blade wear is in the calculator's $0.02/unit wear assumption, not a measured figure for this machine",
+        "throughput_notes": "Cut speed up to 14.1 in/s rated; sticker sheet cycle time (load, scan marks, cut, unload) not verified",
+        "labor_time_notes": "Estimate (not measured): weeding/peeling and mat handling dominate hands-on minutes; site example 1.0–2.4 min per finished sticker for the whole route",
+        "waste_notes": "Estimate (not measured): registration failures and weeding tears drive waste; site example assumes 15%"
+      },
+      "price": {
+        "amount_usd": 199,
+        "merchant": "Cricut",
+        "config": "Certified Refurbished machine",
+        "promo": false,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://cricut.com/en-us/sale/refurbished-open-box-machines/certified-refurbished-cricut-explore-4/2012871.html"
+      },
+      "compatibility": [
+        {
+          "relation": "Print Then Cut with a home inkjet printer",
+          "evidence_level": "official",
+          "source": "Cricut product page"
+        },
+        {
+          "relation": "Laser-printed sheets for Print Then Cut",
+          "evidence_level": "unknown",
+          "source": "Cricut specifies inkjet; laser toner compatibility not verified"
+        }
+      ],
+      "fit": {
+        "who_for": "Full 12-inch-class sticker cutting at refurbished price, if you accept refurbished/retail-old-stock status",
+        "who_not": "Do not buy expecting Cricut to sell it new; do not buy for fabric/leather/wood tool work — that is Maker territory",
+        "limits": [
+          "Refurbished-only at Cricut when checked",
+          "Design Space account/internet needed for Print Then Cut per reporting",
+          "No rotary/knife tool system"
+        ],
+        "solves": [
+          "12 x 24 mat yield vs compact cutters",
+          "Fast rated cut speed for vinyl and sticker sheets"
+        ]
+      },
+      "alternatives": [
+        "silhouette-cameo-5",
+        "cricut-joy-xtra"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/3-inch-sticker-yield",
+        "/printer-cutter-buying"
+      ],
+      "sources": [
+        {
+          "label": "Cricut Certified Refurbished Explore 4 (official)",
+          "url": "https://cricut.com/en-us/sale/refurbished-open-box-machines/certified-refurbished-cricut-explore-4/2012871.html",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "status"
+          ]
+        },
+        {
+          "label": "Cricut Explore 4 product page (official specs)",
+          "url": "https://cricut.com/en/cutting-machines/cricut-explore/cricut-explore-4/cricut-explore-4/2011073.html",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs",
+            "materials"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "cricut-maker-4",
+      "brand": "Cricut",
+      "model": "Maker 4",
+      "category": "cutter",
+      "us_sku_or_variant": "2011084",
+      "status": "Current at Cricut when checked 2026-12-24, sold beside a newer Maker 5",
+      "aliases": [
+        "Maker 4"
+      ],
+      "specs": {
+        "max_media": "12 in class: 12 x 12 / 12 x 24 in mats; Smart Materials rolls",
+        "printable_or_cut_area": "Max cut 11.5 x 23.5 in on mat; 11.7 in x 12 ft Smart Materials (Smart Iron-On limited to 4 ft per Cricut FAQ reporting). Print Then Cut up to about 15.9 x 9.9 in on tabloid (third-party reporting)",
+        "registration_marks": "Print Then Cut sensor marks from your inkjet printer",
+        "materials": [
+          "300+ materials per Cricut incl. leather, wood, vinyl, iron-on, cardstock, stickers",
+          "Materials up to 2.4 mm with Knife Blade"
+        ],
+        "ink_or_consumable": "Blades/tools, mats, Smart Materials; many tools sold separately. Estimate (not measured): tool purchases, not wear, are the real consumable risk — budget only tools you will use",
+        "throughput_notes": "Cut speed up to 14.1 in/s rated; thick-material cuts take multiple passes — sticker cycle time not verified",
+        "labor_time_notes": "Estimate (not measured): same weeding/handling burden as Explore class for stickers",
+        "waste_notes": "Estimate (not measured): site example assumes 15% route waste"
+      },
+      "price": {
+        "amount_usd": 349,
+        "merchant": "Cricut",
+        "config": "Machine only (MSRP $399)",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://cricut.com/en-us/cutting-machines/cricut-maker/cricut-maker-4/cricut-maker-4/2011084.html"
+      },
+      "compatibility": [
+        {
+          "relation": "Print Then Cut with a home inkjet printer",
+          "evidence_level": "official",
+          "source": "Cricut product page"
+        },
+        {
+          "relation": "13-tool system incl. rotary/knife/engraving",
+          "evidence_level": "official",
+          "source": "Cricut materials/tools claims; individual tools sold separately"
+        }
+      ],
+      "fit": {
+        "who_for": "Sticker sellers who also cut fabric, leather, matboard or engrave, and will use the tool system",
+        "who_not": "Do not buy for stickers alone if an Explore-class machine covers your sheets — you pay for tools you may never mount",
+        "limits": [
+          "Heaviest Cricut here at 15.4 lb",
+          "Tools sold separately",
+          "Same sticker cut area as Explore 4"
+        ],
+        "solves": [
+          "One machine for stickers plus thick/fabric work",
+          "Tabloid Print Then Cut class area"
+        ]
+      },
+      "alternatives": [
+        "cricut-explore-4",
+        "silhouette-cameo-5"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/printer-cutter-buying"
+      ],
+      "sources": [
+        {
+          "label": "Cricut Maker 4 product page (official)",
+          "url": "https://cricut.com/en-us/cutting-machines/cricut-maker/cricut-maker-4/cricut-maker-4/2011084.html",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "materials"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "cricut-joy-xtra",
+      "brand": "Cricut",
+      "model": "Joy Xtra",
+      "category": "cutter",
+      "us_sku_or_variant": "2010313",
+      "status": "Current at Cricut when checked 2026-12-24",
+      "aliases": [
+        "Joy Xtra"
+      ],
+      "specs": {
+        "max_media": "Letter/A4 sheets on 8.5 x 12 in mat; Smart Materials up to 8.5 in wide",
+        "printable_or_cut_area": "Max cut 8.2 x 11.7 in on mat; 8.5 in x 4 ft Smart Materials. Print Then Cut about 7.4 x 9.9 in on Letter (third-party reporting of Cricut limits)",
+        "registration_marks": "Print Then Cut sensor marks; works on white, light and simple patterned materials per reporting",
+        "materials": [
+          "50+ materials per Cricut: vinyl, iron-on, cardstock, sticker sheets"
+        ],
+        "ink_or_consumable": "Blade, mats (machine-only box has no mat per reporting), Smart Materials. Estimate (not measured): add a mat pack to the true entry cost",
+        "throughput_notes": "Cut speed 5.65 in/s rated — slower than Explore/Maker class",
+        "labor_time_notes": "Estimate (not measured): smaller sheets mean more load/unload cycles per 100 stickers than 12-inch machines",
+        "waste_notes": "Estimate (not measured): Print Then Cut area smaller than the sheet, so edge waste is structural; site yield guide quantifies layout waste"
+      },
+      "price": {
+        "amount_usd": 149,
+        "merchant": "Cricut",
+        "config": "Machine only, no mat in box (MSRP $179)",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://cricut.com/en-us/cutting-machines/cricut-joy-xtra/cricut-joy-xtra/2010313-base.html"
+      },
+      "compatibility": [
+        {
+          "relation": "Print Then Cut with a home inkjet printer on Letter",
+          "evidence_level": "official",
+          "source": "Cricut product page"
+        },
+        {
+          "relation": "12-inch materials / tabloid sheets",
+          "evidence_level": "conflict",
+          "source": "Not supported — max cut width 8.5 in; do not plan 12-inch work on this machine"
+        }
+      ],
+      "fit": {
+        "who_for": "Small desk, Letter sticker sheets, lowest Cricut entry price for Print Then Cut",
+        "who_not": "Do not buy for 12-inch vinyl, tabloid sheets, scoring, or high daily sheet counts",
+        "limits": [
+          "No mat in machine-only box",
+          "Bluetooth only, no scoring per reporting",
+          "Slower rated cut speed"
+        ],
+        "solves": [
+          "Letter Print Then Cut in a 6 lb machine",
+          "Cheapest verified Cricut sticker route here"
+        ]
+      },
+      "alternatives": [
+        "silhouette-portrait-4",
+        "cricut-explore-4"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/3-inch-sticker-yield"
+      ],
+      "sources": [
+        {
+          "label": "Cricut Joy Xtra product page (official)",
+          "url": "https://cricut.com/en-us/cutting-machines/cricut-joy-xtra/cricut-joy-xtra/2010313-base.html",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "materials"
+          ]
+        },
+        {
+          "label": "Joy Xtra sticker review (Print Then Cut area, mat in box)",
+          "url": "https://theprinterreview.com/reviews/cricut-joy-xtra-review",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "printable_or_cut_area",
+            "ink_or_consumable"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "silhouette-cameo-5",
+      "brand": "Silhouette",
+      "model": "CAMEO 5α (Cameo 5 Alpha)",
+      "category": "cutter",
+      "us_sku_or_variant": null,
+      "status": "Current at Silhouette America when checked 2026-12-24 as the CAMEO 5α; the plain Cameo 5 name now maps to this Alpha revision",
+      "aliases": [
+        "Cameo 5",
+        "CAMEO5",
+        "Cameo 5 Alpha"
+      ],
+      "specs": {
+        "max_media": "12 in class; guaranteed operating area 12 x 24 in with mat; lined material up to 11.6 in wide",
+        "printable_or_cut_area": "Cutting area 12 x 24 in with mat; 11.6 in x 16 ft with lined material. Maximum Print & Cut area not published in sources read",
+        "registration_marks": "Four-point registration mark system (upgraded from three-point) with vertical/horizontal correction per Silhouette",
+        "materials": [
+          "Vinyl, heat transfer, cardstock, sticker sheets; max material thickness 3 mm"
+        ],
+        "ink_or_consumable": "AutoBlade, mats, roll materials. Estimate (not measured): blade/mat wear not measured; calculator wear assumption is $0.02/unit",
+        "throughput_notes": "Max cutting speed 300 mm/s rated (sketching 400 mm/s); sticker cycle time not verified",
+        "labor_time_notes": "Estimate (not measured): offline Studio software can cut setup friction; weeding still dominates",
+        "waste_notes": "Estimate (not measured): four-point marks aim to cut misregistration waste; no measured rate"
+      },
+      "price": {
+        "amount_usd": 279.99,
+        "merchant": "Silhouette America",
+        "config": "Machine only, Matte Black (regular $299.99)",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.silhouetteamerica.com/silhouette-cameo5-nqt-1"
+      },
+      "compatibility": [
+        {
+          "relation": "Print & Cut with registration marks from your printer",
+          "evidence_level": "official",
+          "source": "Silhouette America product page"
+        },
+        {
+          "relation": "SVG import in free Studio edition",
+          "evidence_level": "unknown",
+          "source": "Paid Studio upgrades exist; free-edition SVG limits not verified in sources read"
+        }
+      ],
+      "fit": {
+        "who_for": "12-inch sticker/vinyl work with offline software and long lined-material cuts",
+        "who_not": "Do not buy if you need Cricut's tool ecosystem or a published Print & Cut maximum area before purchase",
+        "limits": [
+          "Print & Cut max area not published in sources read",
+          "Bundle pricing is confusing — machine-only vs bundles differ widely",
+          "Alpha revision naming vs older Cameo 5 listings"
+        ],
+        "solves": [
+          "16 ft lined-material cutting without a mat",
+          "Four-point registration correction for distorted prints"
+        ]
+      },
+      "alternatives": [
+        "cricut-explore-4",
+        "cricut-maker-4"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/3-inch-sticker-yield",
+        "/design-files-diy-or-outsource"
+      ],
+      "sources": [
+        {
+          "label": "Silhouette America CAMEO 5α page (official)",
+          "url": "https://www.silhouetteamerica.com/silhouette-cameo5-nqt-1",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "registration_marks"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "silhouette-portrait-4",
+      "brand": "Silhouette",
+      "model": "Portrait 4",
+      "category": "cutter",
+      "us_sku_or_variant": null,
+      "status": "Listed at Silhouette America when checked 2026-12-24, but a third-party check on 2026-12-09 reported it out of stock and off the machines page — verify stock before planning a purchase",
+      "aliases": [
+        "Portrait 4"
+      ],
+      "specs": {
+        "max_media": "8.5 in cutting width; materials as small as 5 in wide",
+        "printable_or_cut_area": "Cutting area 8.5 x 12 in with mat; 8.6 in x 4.5 ft lined material with roll feeder per spec table (feature list elsewhere says up to 16 ft — conflicting figures, spec table used here). Print & Cut maximum area not published",
+        "registration_marks": "Print & Cut registration marks (three-point per reporting)",
+        "materials": [
+          "Vinyl, heat transfer, cardstock, sticker/label sheets; max thickness 2 mm"
+        ],
+        "ink_or_consumable": "AutoBlade and 8.5 x 12 mat included per reporting; replacement mats listed from $12.99 (Dec 2026 reporting). Estimate (not measured): wear not measured",
+        "throughput_notes": "Max cutting speed 100 mm/s (Silhouette Europe table) — slowest cutter here",
+        "labor_time_notes": "Estimate (not measured): USB + offline Studio; small sheets mean more cycles per batch",
+        "waste_notes": "Estimate (not measured): no measured waste rate"
+      },
+      "price": {
+        "amount_usd": 179.99,
+        "merchant": "Silhouette America",
+        "config": "Machine only, White (regular $199.99); stock conflict — see status",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.silhouetteamerica.com/portrait-4"
+      },
+      "compatibility": [
+        {
+          "relation": "Print & Cut registration marks",
+          "evidence_level": "third-party",
+          "source": "Reporting of Silhouette pages; max area not published"
+        },
+        {
+          "relation": "Matless length 4.5 ft vs 16 ft",
+          "evidence_level": "conflict",
+          "source": "Silhouette spec table vs feature list disagree; treat 4.5 ft as the safe figure"
+        }
+      ],
+      "fit": {
+        "who_for": "Letter sticker sheets with USB/offline software in a 4 lb machine",
+        "who_not": "Do not buy for 12-inch sheets, thick materials over 2 mm, or if stock cannot be confirmed",
+        "limits": [
+          "Stock status conflict when checked",
+          "Slowest rated speed here",
+          "One tool holder, no rotary support per reporting"
+        ],
+        "solves": [
+          "Letter Print & Cut without Cricut's ecosystem",
+          "Matless lined vinyl in a compact body"
+        ]
+      },
+      "alternatives": [
+        "cricut-joy-xtra",
+        "silhouette-cameo-5"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/3-inch-sticker-yield"
+      ],
+      "sources": [
+        {
+          "label": "Silhouette America Portrait 4 page (official)",
+          "url": "https://www.silhouetteamerica.com/portrait-4",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs"
+          ]
+        },
+        {
+          "label": "Portrait 4 review (stock conflict, Print & Cut)",
+          "url": "http://theprinterreview.com/reviews/silhouette-portrait-4-review",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "status",
+            "registration_marks"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "brother-scanncut-sdx125e",
+      "brand": "Brother",
+      "model": "ScanNCut DX SDX125E",
+      "category": "cutter",
+      "us_sku_or_variant": "SDX125E (aqua) / SDX125EGY (gray)",
+      "status": "Current at Brother when checked 2026-12-24 (gray in stock, aqua out of stock per Dec 9 reporting); replaces the SDX125 naming",
+      "aliases": [
+        "SDX125",
+        "ScanNCut SDX125"
+      ],
+      "specs": {
+        "max_media": "12 x 12 in mat in box; 12 x 24 in mat optional",
+        "printable_or_cut_area": "Cut area 12 x 12 in on included mat (12 x 24 optional); scanner width 11.7 in, scans limited to the 12 x 12 mat per reporting",
+        "registration_marks": "None needed — built-in 600 dpi scanner reads printed/drawn outlines directly",
+        "materials": [
+          "Paper, vinyl, fabric, felt, foam, chipboard up to 3 mm with Auto Blade"
+        ],
+        "ink_or_consumable": "Auto Blade, mats; optional vinyl/thin-fabric/rotary blades. Estimate (not measured): blade/mat wear not measured",
+        "throughput_notes": "Cut speed/force not published in sources read; scanning adds a step per sheet",
+        "labor_time_notes": "Estimate (not measured): standalone touchscreen removes computer steps; scan-and-cut handling still per sheet",
+        "waste_notes": "Estimate (not measured): no registration-mark waste, but scan outline quality decides rejects; no measured rate"
+      },
+      "price": {
+        "amount_usd": 449.99,
+        "merchant": "Brother (price via third-party review report — not read directly from Brother)",
+        "config": "Machine, gray SDX125EGY",
+        "promo": false,
+        "source_date": "2026-12-09",
+        "reviewed_date": "2026-12-24",
+        "url": "https://theprinterreview.com/reviews/brother-scanncut-sdx125e-review"
+      },
+      "compatibility": [
+        {
+          "relation": "Cut around printed stickers without registration marks",
+          "evidence_level": "official",
+          "source": "Brother ScanNCut scanner feature (retailer/official descriptions)"
+        },
+        {
+          "relation": "Roll feeder long cuts (70.2 in)",
+          "evidence_level": "conflict",
+          "source": "Accessory reported discontinued — do not plan long roll work on it"
+        }
+      ],
+      "fit": {
+        "who_for": "Hand-drawn or stamped art, fabric, and computer-free cutting from a touchscreen",
+        "who_not": "Do not buy as a pure sticker throughput machine at this price if a registration-mark cutter covers your sheets for less",
+        "limits": [
+          "Highest cutter price here",
+          "Scan area capped at 12 x 12 mat",
+          "CanvasWorkspace web version discontinued per reporting; PC app + account needed"
+        ],
+        "solves": [
+          "No registration marks, no computer for scan-cut jobs",
+          "Auto blade depth up to 3 mm"
+        ]
+      },
+      "alternatives": [
+        "cricut-maker-4",
+        "silhouette-cameo-5"
+      ],
+      "related_articles": [
+        "/cutting",
+        "/design-files-diy-or-outsource"
+      ],
+      "sources": [
+        {
+          "label": "Third-party review reporting Brother price/specs (Dec 9 2026) — price is a third-party report, not a direct Brother listing read",
+          "url": "https://theprinterreview.com/reviews/brother-scanncut-sdx125e-review",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "status",
+            "specs"
+          ]
+        },
+        {
+          "label": "Best Buy SDX125E listing (features)",
+          "url": "https://www.bestbuy.com/product/brother-scanncut-dx-sdx125-electronic-cutting-machine-with-built-in-scanner-grey-aqua/J7CJ38KVHS/sku/12920500",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "materials",
+            "registration_marks"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "liene-pixcut-s1",
+      "brand": "Liene",
+      "model": "PixCut S1",
+      "category": "all-in-one",
+      "us_sku_or_variant": "DHP700",
+      "status": "Current at Liene when checked 2026-12-24",
+      "aliases": [
+        "PixCut S1"
+      ],
+      "specs": {
+        "max_media": "4 x 7 in sticker sheets; 4 x 6 in photo paper; 36-sheet cassette",
+        "printable_or_cut_area": "Sticker printing size 3.9 x 6.7 in on a 4 x 7 sheet — a 3-inch sticker fits at most twice per sheet before gaps, which is why the calculator keeps this route unconfirmed until yield matches your size",
+        "registration_marks": "Internal print-laminate-cut workflow; no user registration marks",
+        "materials": [
+          "Liene 4 x 7 sticker sheets and 4 x 6 photo paper only (proprietary consumables)",
+          "Kiss-cut only per reporting — stickers stay on backing"
+        ],
+        "ink_or_consumable": "Dye-sublimation ribbon cartridge, about 36 sheets per cartridge. Estimate (not measured): refills reported around $0.60/sheet in Dec 2026 reporting; calculator reference is $0.60/sheet — enter your refill quote",
+        "throughput_notes": "Printing speed 59 sec per sheet rated; cutting single-axis up to 2 in/s; full sheet cycle time not verified",
+        "labor_time_notes": "Estimate (not measured): least handling of any route here, but 36-sheet cassette and small sheets cap batch size",
+        "waste_notes": "Estimate (not measured): small-sheet geometry waste is structural (see yield guide); misprint rate not measured"
+      },
+      "price": {
+        "amount_usd": 279.99,
+        "merchant": "Liene",
+        "config": "Starter Kit list price; $249.99 holiday sale seen 2026-12-09",
+        "promo": false,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.liene-life.com/products/pixcut-s1-photo-sticker-printer-and-cutter"
+      },
+      "compatibility": [
+        {
+          "relation": "Same finished size/material as separate route in calculator",
+          "evidence_level": "unknown",
+          "source": "Must be confirmed by the user per size/material; calculator excludes it from ranking until confirmed"
+        },
+        {
+          "relation": "Third-party sticker sheets",
+          "evidence_level": "unknown",
+          "source": "Proprietary 4 x 7 media; third-party sheet compatibility not verified"
+        }
+      ],
+      "fit": {
+        "who_for": "Small stickers and photo stickers with minimum setup, accepting proprietary 4 x 7 sheets",
+        "who_not": "Do not buy for 3-inch stickers at volume without doing the yield math — at most two per sheet; do not buy if you need die-cut-through singles (kiss-cut only per reporting)",
+        "limits": [
+          "4 x 7 sheet ceiling",
+          "Proprietary consumables, ~36 sheets per cartridge",
+          "Bluetooth app workflow",
+          "Calculator route stays unconfirmed until you confirm same size/shape/material"
+        ],
+        "solves": [
+          "Print, laminate and cut in one machine",
+          "No registration-mark setup"
+        ]
+      },
+      "alternatives": [
+        "xtool-m2",
+        "cricut-joy-xtra"
+      ],
+      "related_articles": [
+        "/all-in-one-limits",
+        "/3-inch-sticker-yield",
+        "/100-units"
+      ],
+      "sources": [
+        {
+          "label": "Liene PixCut S1 product page (official specs/price)",
+          "url": "https://www.liene-life.com/products/pixcut-s1-photo-sticker-printer-and-cutter",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "us_sku_or_variant"
+          ]
+        },
+        {
+          "label": "PixCut S1 review (refill cost, kiss-cut, Dec 9 price)",
+          "url": "https://theprinterreview.com/reviews/liene-pixcut-s1-review",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "ink_or_consumable",
+            "materials"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "xtool-m2",
+      "brand": "xTool",
+      "model": "M2 (10W Color Print & Cut Bundle)",
+      "category": "all-in-one",
+      "us_sku_or_variant": null,
+      "status": "Current at xTool when checked 2026-12-24; standalone versions do NOT include the inkjet module — the print-and-cut bundle is the relevant configuration",
+      "aliases": [
+        "xTool M2"
+      ],
+      "specs": {
+        "max_media": "Laser bed 426 x 320 mm (16.7 x 12.6 in) for 10W/20W; sheet materials on the bed",
+        "printable_or_cut_area": "Inkjet print area about 300 x 284–294 mm (sources differ slightly); laser cut area 426 x 320 mm. Print area, not laser area, caps sticker artwork",
+        "registration_marks": "Camera positioning (dual camera) for print-and-cut alignment per reporting; no printed registration marks described",
+        "materials": [
+          "PVC-free label/sticker paper for laser cutting per xTool guidance — PVC/vinyl sticker stock is a laser-safety problem, verify your sheet",
+          "Paper, cardstock, wood, felt and other laser materials"
+        ],
+        "ink_or_consumable": "CMYK inkjet cartridge 40 ml, rated about 800 pages at 5% coverage; spare cartridge reported $59. Estimate (not measured): sticker coverage is far above 5%, so per-sheet ink cost is not verified",
+        "throughput_notes": "Max head speed 600 mm/s rated; sticker sheet cycle time not verified; ventilation/air purification is part of the real setup",
+        "labor_time_notes": "Estimate (not measured): module swaps and laser setup add handling vs a blade cutter",
+        "waste_notes": "Estimate (not measured): laser kerf/char on paper edges and test cuts drive waste; no measured rate"
+      },
+      "price": {
+        "amount_usd": 599,
+        "merchant": "xTool official store",
+        "config": "10W Color Print & Cut Bundle; a later listing showed $749, so verify the current bundle price before budgeting",
+        "promo": true,
+        "source_date": "2026-11-11",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+      },
+      "compatibility": [
+        {
+          "relation": "Print-and-cut sticker sheets",
+          "evidence_level": "official",
+          "source": "xTool positions M2 around print-and-cut sticker/label workflows; PVC-free media only for laser"
+        },
+        {
+          "relation": "Blade cutting (vinyl/HTV/fabric)",
+          "evidence_level": "conflict",
+          "source": "M2 has no blade — that was the discontinued M1 Ultra; do not plan blade work"
+        }
+      ],
+      "fit": {
+        "who_for": "Sellers who also laser-cut wood/acrylic/paper goods and want color print-and-cut on the same bed",
+        "who_not": "Do not buy as a sticker-only machine without costing ventilation, PVC-free media limits and bundle price; do not buy the standalone expecting printing",
+        "limits": [
+          "Laser, not blade: PVC vinyl is out",
+          "Inkjet module is a paid bundle component",
+          "Price conflict in sources ($599 promo vs $749 later) — verify before budgeting",
+          "Calculator all-in-one route does not model this machine; it stays unconfirmed/user-input only"
+        ],
+        "solves": [
+          "Print and laser-cut in one enclosed machine",
+          "Larger bed than desktop blade cutters for signs/wood"
+        ]
+      },
+      "alternatives": [
+        "liene-pixcut-s1",
+        "cricut-maker-4"
+      ],
+      "related_articles": [
+        "/all-in-one-limits",
+        "/printer-cutter-buying"
+      ],
+      "sources": [
+        {
+          "label": "xTool M2 vs M1 Ultra (official xTool guide)",
+          "url": "https://www.xtool.com/blogs/buyer-guide/xtool-m2-vs-m1-ultra",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "status",
+            "materials",
+            "ink_or_consumable"
+          ]
+        },
+        {
+          "label": "xTool M2 review (bundle prices/specs, Oct 31 2026)",
+          "url": "https://www.engraverhq.com/reviews/xtool-m2-review/",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs"
+          ]
+        },
+        {
+          "label": "M2 vs Glowforge Aura (Nov 11 2026 prices)",
+          "url": "https://gypsyi.com/articles/xtool-m2-vs-glowforge-aura-craft-laser-comparison",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price"
+          ]
+        },
+        {
+          "label": "xTool official M2 product page (Color Print & Cut Bundle pricing)",
+          "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "dymo-labelwriter-5xl",
+      "brand": "DYMO",
+      "model": "LabelWriter 5XL",
+      "category": "label-printer",
+      "us_sku_or_variant": "2112554",
+      "status": "Current when checked 2026-12-24",
+      "aliases": [
+        "LabelWriter 5XL",
+        "5XL"
+      ],
+      "specs": {
+        "max_media": "Roll labels up to 4.52 in wide; 4 x 6 in shipping labels",
+        "printable_or_cut_area": "Max printing width 4.16 in at 300 dpi",
+        "registration_marks": "Automatic Label Recognition reads the installed DYMO roll (size/type/remaining)",
+        "materials": [
+          "DYMO Authentic LabelWriter labels only per DYMO",
+          "Direct thermal — no ink/toner/ribbon"
+        ],
+        "ink_or_consumable": "Labels only. Estimate (not measured): authentic-label cost per 4 x 6 is the running cost to quote; third-party rolls are not supported per DYMO",
+        "throughput_notes": "Up to 53 labels/min rated; USB + LAN Ethernet",
+        "labor_time_notes": "Estimate (not measured): network sharing saves walk-to-printer time in multi-person packing; break-even is minutes saved per parcel (see shipping label guide)",
+        "waste_notes": "Estimate (not measured): label-recognition aims to cut wrong-roll waste; no measured rate"
+      },
+      "price": {
+        "amount_usd": 270.8,
+        "merchant": "Scantec",
+        "config": "Printer 2112554 (list $352.46)",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.scantec.com/p/dymo-2112554"
+      },
+      "compatibility": [
+        {
+          "relation": "4 x 6 shipping labels from Etsy/eBay/Amazon/USPS/UPS/FedEx",
+          "evidence_level": "official",
+          "source": "DYMO product claims via retailer listings"
+        },
+        {
+          "relation": "Third-party label rolls",
+          "evidence_level": "conflict",
+          "source": "DYMO states only authentic DYMO labels work; budget accordingly"
+        }
+      ],
+      "fit": {
+        "who_for": "4 x 6 shipping labels with Ethernet sharing and 300 dpi barcodes",
+        "who_not": "Do not buy if you want cheap third-party rolls or Wi-Fi (LAN/USB only)",
+        "limits": [
+          "Authentic-label lock-in",
+          "No Wi-Fi",
+          "Pricier than USB-only 4 x 6 rivals"
+        ],
+        "solves": [
+          "Shared network 4 x 6 label printing",
+          "Roll recognition to avoid mid-run surprises"
+        ]
+      },
+      "alternatives": [
+        "rollo-wireless-x1040",
+        "brother-ql-1100"
+      ],
+      "related_articles": [
+        "/shipping-label-printer",
+        "/packaging-labels"
+      ],
+      "sources": [
+        {
+          "label": "Scantec DYMO 2112554 listing (price/specs)",
+          "url": "https://www.scantec.com/p/dymo-2112554",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "us_sku_or_variant"
+          ]
+        },
+        {
+          "label": "DYMO LabelWriter 5XL (DYMO EU product info)",
+          "url": "https://dymo.eu/Dymo-LabelWriter-5XL/2112725",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "materials",
+            "compatibility"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "dymo-labelwriter-550",
+      "brand": "DYMO",
+      "model": "LabelWriter 550",
+      "category": "label-printer",
+      "us_sku_or_variant": "2112552",
+      "status": "Current when checked 2026-12-24",
+      "aliases": [
+        "LabelWriter 550"
+      ],
+      "specs": {
+        "max_media": "Roll labels up to 2.44 in (62 mm) wide — cannot print 4 x 6 shipping labels",
+        "printable_or_cut_area": "Max printing width about 2.2–2.25 in at 300 dpi",
+        "registration_marks": "Automatic Label Recognition on DYMO rolls",
+        "materials": [
+          "DYMO-branded LabelWriter labels only",
+          "Direct thermal address/file/barcode labels"
+        ],
+        "ink_or_consumable": "Labels only. Estimate (not measured): authentic small-label cost per parcel is the figure to quote",
+        "throughput_notes": "Up to 62 address labels/min over USB rated",
+        "labor_time_notes": "Estimate (not measured): right tool for address/return labels; wrong tool if parcels need 4 x 6 carrier labels",
+        "waste_notes": "Estimate (not measured): no measured waste rate"
+      },
+      "price": {
+        "amount_usd": 146.8,
+        "merchant": "Scantec",
+        "config": "Printer 2112552, USB (list $159.99)",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://www.scantec.com/p/dymo-2112552"
+      },
+      "compatibility": [
+        {
+          "relation": "Address, file and barcode labels",
+          "evidence_level": "official",
+          "source": "DYMO product claims via retailer listings"
+        },
+        {
+          "relation": "4 x 6 shipping labels",
+          "evidence_level": "conflict",
+          "source": "Media max 2.44 in wide — physically cannot print 4 x 6"
+        }
+      ],
+      "fit": {
+        "who_for": "Address/return/barcode labels beside a separate 4 x 6 solution, or letter-mail sellers who never print carrier labels",
+        "who_not": "Do not buy as your shipping label printer for 4 x 6 carrier labels",
+        "limits": [
+          "2.44 in media ceiling",
+          "USB only (Turbo adds LAN)",
+          "Authentic-label lock-in"
+        ],
+        "solves": [
+          "Fast small-label printing with roll recognition",
+          "300 dpi barcodes on narrow labels"
+        ]
+      },
+      "alternatives": [
+        "dymo-labelwriter-5xl",
+        "rollo-wireless-x1040"
+      ],
+      "related_articles": [
+        "/shipping-label-printer",
+        "/packaging-labels"
+      ],
+      "sources": [
+        {
+          "label": "Scantec DYMO 2112552 listing (price/specs)",
+          "url": "https://www.scantec.com/p/dymo-2112552",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "us_sku_or_variant"
+          ]
+        },
+        {
+          "label": "POSMicro LabelWriter 550 specs",
+          "url": "https://posmicro.com/product/labelwriter-550_4433",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "printable_or_cut_area",
+            "throughput_notes"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "rollo-wireless-x1040",
+      "brand": "Rollo",
+      "model": "Wireless Label Printer X1040",
+      "category": "label-printer",
+      "us_sku_or_variant": "X1040",
+      "status": "Current at Rollo when checked 2026-12-24",
+      "aliases": [
+        "Rollo Wireless",
+        "X1040"
+      ],
+      "specs": {
+        "max_media": "Direct thermal labels 1.57–4.1 in wide, roll or fanfold; 4 x 6 shipping labels",
+        "printable_or_cut_area": "4 x 6 label class at 203 dpi",
+        "registration_marks": "Not applicable — label printer; auto label detection per Rollo claims not verified in sources read",
+        "materials": [
+          "Any direct thermal labels in width range (third-party friendly per reporting)",
+          "No ink/toner/ribbon"
+        ],
+        "ink_or_consumable": "Labels only; Rollo 4 x 6 fanfold reported $19.99/500 (4¢/label) on 2026-12-23. Estimate (not measured): your label quote may differ",
+        "throughput_notes": "150 mm/s, about one 4 x 6 label per second rated; Wi-Fi + AirPrint + USB backup",
+        "labor_time_notes": "Estimate (not measured): phone/tablet printing removes the walk-to-computer step; break-even per shipping label guide",
+        "waste_notes": "Estimate (not measured): no measured waste rate"
+      },
+      "price": {
+        "amount_usd": 279.99,
+        "merchant": "Rollo official store price (via third-party report — link is the report, not Rollo store)",
+        "config": "Wireless printer with 500 4 x 6 labels included from Rollo",
+        "promo": false,
+        "source_date": "2026-12-23",
+        "reviewed_date": "2026-12-24",
+        "url": "https://operatoraisle.com/shipping-label-printer-holiday-cutoff/"
+      },
+      "compatibility": [
+        {
+          "relation": "AirPrint from iPhone/iPad/Mac; Wi-Fi from Android/Windows/Chromebook/Linux",
+          "evidence_level": "third-party",
+          "source": "Dec 2026 reporting of Rollo official specs"
+        },
+        {
+          "relation": "300 dpi barcode requirement",
+          "evidence_level": "conflict",
+          "source": "203 dpi only — if a carrier/workflow demands 300 dpi, choose DYMO/Brother class instead"
+        }
+      ],
+      "fit": {
+        "who_for": "Several people/devices printing 4 x 6 labels over Wi-Fi with third-party label freedom",
+        "who_not": "Do not buy if one USB computer is your whole packing desk (the USB X1038 is cheaper) or you need 300 dpi",
+        "limits": [
+          "203 dpi",
+          "Wi-Fi premium over USB model",
+          "Price evidence is third-party reporting of Rollo's store, checked 2026-12-23"
+        ],
+        "solves": [
+          "Driver-free AirPrint label printing",
+          "Third-party 4 x 6 label economics"
+        ]
+      },
+      "alternatives": [
+        "dymo-labelwriter-5xl",
+        "brother-ql-1100"
+      ],
+      "related_articles": [
+        "/shipping-label-printer",
+        "/packaging-labels"
+      ],
+      "sources": [
+        {
+          "label": "Third-party comparison reporting Rollo official-store prices checked 2026-12-23 — price is a third-party report; the link is not the Rollo store",
+          "url": "https://operatoraisle.com/shipping-label-printer-holiday-cutoff/",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs",
+            "ink_or_consumable"
+          ]
+        },
+        {
+          "label": "Rollo Wireless vs USB guide (specs)",
+          "url": "https://labelprinterguide.ink/rollo-label-printer-wireless-vs-usb/",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs",
+            "throughput_notes"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "brother-ql-1100",
+      "brand": "Brother",
+      "model": "QL-1100",
+      "category": "label-printer",
+      "us_sku_or_variant": "QL1100 (bundle variant QL1100CV4)",
+      "status": "Current when checked 2026-12-24; Brother sells a QL-1100CV4 bundle and refurbished units — verify which configuration a listing is",
+      "aliases": [
+        "QL-1100",
+        "QL1100"
+      ],
+      "specs": {
+        "max_media": "Labels up to 4.09 in wide, up to 36 in long (continuous); DK die-cut and continuous tapes",
+        "printable_or_cut_area": "Max print width 4 in at 300 dpi; built-in auto cutter, banners up to 3 ft",
+        "registration_marks": "Automatic crop function for product/barcode labels from Letter/A4 templates (Windows only per Brother)",
+        "materials": [
+          "Brother DK easy-peel labels and continuous paper/film tapes",
+          "Direct thermal — no ink/toner"
+        ],
+        "ink_or_consumable": "DK label rolls. Estimate (not measured): DK roll cost per 4 x 6 is the running cost to quote vs third-party fanfold",
+        "throughput_notes": "Up to 69 standard address labels/min rated, 4.33 in/s; USB + USB host",
+        "labor_time_notes": "Estimate (not measured): auto cutter and crop function save trimming steps for product labels",
+        "waste_notes": "Estimate (not measured): continuous tape can cut label-size waste; no measured rate"
+      },
+      "price": {
+        "amount_usd": 239.99,
+        "merchant": "ThinkEDU",
+        "config": "Printer, USB (was $344.99); Brother bundle/refurb prices differ",
+        "promo": true,
+        "source_date": "2026-12-24",
+        "reviewed_date": "2026-12-24",
+        "url": "https://thinkedu.com/collections/thermal-printers/products/brother-ql-1100-desktop-direct-thermal-printer-monochrome-label-print-usb-ql1100"
+      },
+      "compatibility": [
+        {
+          "relation": "Wide-format shipping/product labels up to 4 in",
+          "evidence_level": "official",
+          "source": "Brother USA QL-1100 page"
+        },
+        {
+          "relation": "Wi-Fi/phone printing",
+          "evidence_level": "unknown",
+          "source": "Base QL-1100 is USB class; wireless is the QL-1110NWB sibling — not verified for this model"
+        }
+      ],
+      "fit": {
+        "who_for": "300 dpi 4-inch labels plus continuous tape/banners from one USB desk",
+        "who_not": "Do not buy expecting Wi-Fi/AirPrint; do not confuse bundle/refurbished listings with new base unit",
+        "limits": [
+          "USB class connectivity",
+          "DK tape economics vs fanfold",
+          "Listing configuration confusion (bundle/refurb)"
+        ],
+        "solves": [
+          "4-inch labels with auto cutter",
+          "Product/barcode label cropping from sheet templates"
+        ]
+      },
+      "alternatives": [
+        "rollo-wireless-x1040",
+        "dymo-labelwriter-5xl"
+      ],
+      "related_articles": [
+        "/shipping-label-printer",
+        "/packaging-labels"
+      ],
+      "sources": [
+        {
+          "label": "Brother USA QL-1100 page (official)",
+          "url": "https://www.brother-usa.com/p/label-printers/QL1100?Condition=Refurb",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "specs",
+            "status",
+            "compatibility"
+          ]
+        },
+        {
+          "label": "ThinkEDU QL-1100 listing (price/specs)",
+          "url": "https://thinkedu.com/collections/thermal-printers/products/brother-ql-1100-desktop-direct-thermal-printer-monochrome-label-print-usb-ql1100",
+          "date_checked": "2026-12-24",
+          "fields": [
+            "price",
+            "specs"
+          ]
+        }
+      ],
+      "url": "https://craftsellergear.com/planner",
+      "source_date": "2026-12-24"
+    }
+  ],
+  "site": "CraftSellerGear",
+  "url": "https://craftsellergear.com/",
+  "licence": "CC BY 4.0 — attribute CraftSellerGear with a link to https://craftsellergear.com/",
+  "api_version": "1.1.0",
+  "formula_version": "1.0.0",
+  "data_updated": "2026-12-24",
+  "prices": "Dated reference prices from named sources, not live retailer prices; check the retailer before buying."
+}
