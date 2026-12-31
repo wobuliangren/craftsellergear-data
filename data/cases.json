@@ -1,86 +1,82 @@
 {
-  "cases": [
-    {
-      "id": "100-per-month-1min",
-      "title": "100 stickers/month, 1 hands-on minute each",
-      "conditions": {
-        "units_per_month": 100,
-        "designs": 1,
-        "per_sheet": 6,
-        "sheet_cost_usd": 0.345,
-        "waste_pct": 15,
-        "minutes_per_unit": 1,
-        "hourly_rate_usd": 15,
-        "wear_per_unit_usd": 0.02,
-        "equipment_usd": 404,
-        "outsource_quote_usd": 0.94,
-        "payback_target_months": 12
-      },
-      "result": {
-        "unit_cost_usd": 0.338,
-        "payback_months": 6.7,
-        "recommendation": "Buy separate printer + cutter"
-      },
-      "note": "Production cost only: excludes platform fees, packaging, postage, returns, tax and design.",
-      "url": "https://craftsellergear.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "100-per-month-2.4min",
-      "title": "Same volume, 2.4 hands-on minutes each",
-      "conditions": {
-        "units_per_month": 100,
-        "designs": 1,
-        "per_sheet": 6,
-        "sheet_cost_usd": 0.345,
-        "waste_pct": 15,
-        "minutes_per_unit": 2.4,
-        "hourly_rate_usd": 15,
-        "wear_per_unit_usd": 0.02,
-        "equipment_usd": 404,
-        "outsource_quote_usd": 0.94,
-        "payback_target_months": 12
-      },
-      "result": {
-        "unit_cost_usd": 0.688,
-        "payback_months": 16,
-        "recommendation": "OUTSOURCE FOR NOW — DON'T BUY YET (target 12 months)"
-      },
-      "note": "Labor time flips the answer; measure your real hands-on minutes before buying.",
-      "url": "https://craftsellergear.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "quote-030-never",
-      "title": "Outsource quote drops to $0.30/unit",
-      "conditions": {
-        "units_per_month": 100,
-        "designs": 1,
-        "per_sheet": 6,
-        "sheet_cost_usd": 0.345,
-        "waste_pct": 15,
-        "minutes_per_unit": 1,
-        "hourly_rate_usd": 15,
-        "wear_per_unit_usd": 0.02,
-        "equipment_usd": 404,
-        "outsource_quote_usd": 0.3,
-        "payback_target_months": 12
-      },
-      "result": {
-        "unit_cost_usd": 0.338,
-        "payback": "never at this quote",
-        "recommendation": "Outsource; do not buy"
-      },
-      "note": "DIY unit cost above the quote means equipment never pays back.",
-      "url": "https://craftsellergear.com/planner",
-      "source_date": "2026-12-24"
-    }
-  ],
-  "site": "CraftSellerGear",
-  "url": "https://craftsellergear.com/",
-  "license": "CC BY 4.0 — attribute CraftSellerGear with a link to https://craftsellergear.com/",
-  "api_version": "1.1.0",
-  "formula_version": "1.0.0",
-  "data_updated": "2026-12-24",
-  "prices": "Dated reference prices from named sources, not live retailer prices; check the retailer before buying."
+ "cases": [
+  {
+   "id": "100-per-month-1min",
+   "title": "100 stickers/month, 1 hands-on minute each",
+   "conditions": {
+    "units_per_month": 100,
+    "designs": 1,
+    "per_sheet": 6,
+    "sheet_cost_usd": 0.345,
+    "waste_pct": 15,
+    "minutes_per_unit": 1,
+    "hourly_rate_usd": 15,
+    "wear_per_unit_usd": 0.02,
+    "equipment_usd": 404,
+    "outsource_quote_usd": 0.94,
+    "payback_target_months": 12
+   },
+   "result": {
+    "unit_cost_usd": 0.338,
+    "payback_months": 6.7,
+    "recommendation": "Buy separate printer + cutter"
+   },
+   "note": "Production cost only: excludes platform fees, packaging, postage, returns, tax and design.",
+   "url": "https://craftsellergear.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "100-per-month-2.4min",
+   "title": "Same volume, 2.4 hands-on minutes each",
+   "conditions": {
+    "units_per_month": 100,
+    "designs": 1,
+    "per_sheet": 6,
+    "sheet_cost_usd": 0.345,
+    "waste_pct": 15,
+    "minutes_per_unit": 2.4,
+    "hourly_rate_usd": 15,
+    "wear_per_unit_usd": 0.02,
+    "equipment_usd": 404,
+    "outsource_quote_usd": 0.94,
+    "payback_target_months": 12
+   },
+   "result": {
+    "unit_cost_usd": 0.688,
+    "payback_months": 16.0,
+    "recommendation": "OUTSOURCE FOR NOW — DON'T BUY YET (target 12 months)"
+   },
+   "note": "Labor time flips the answer; measure your real hands-on minutes before buying.",
+   "url": "https://craftsellergear.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "quote-030-never",
+   "title": "Outsource quote drops to $0.30/unit",
+   "conditions": {
+    "units_per_month": 100,
+    "designs": 1,
+    "per_sheet": 6,
+    "sheet_cost_usd": 0.345,
+    "waste_pct": 15,
+    "minutes_per_unit": 1,
+    "hourly_rate_usd": 15,
+    "wear_per_unit_usd": 0.02,
+    "equipment_usd": 404,
+    "outsource_quote_usd": 0.3,
+    "payback_target_months": 12
+   },
+   "result": {
+    "unit_cost_usd": 0.338,
+    "payback": "never at this quote",
+    "recommendation": "Outsource; do not buy"
+   },
+   "note": "DIY unit cost above the quote means equipment never pays back.",
+   "url": "https://craftsellergear.com/planner",
+   "source_date": "2026-12-24"
+  }
+ ],
+ "data_updated": "2026-12-24",
+ "site": "CraftSellerGear",
+ "url": "https://craftsellergear.com/"
 }

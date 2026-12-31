@@ -1,18 +1,25 @@
 {
-  "name": "craftsellergear-data",
-  "site": "https://craftsellergear.com",
-  "skill": "https://craftsellergear.com/SKILL.md",
-  "license": "CC BY 4.0",
-  "counts": {"devices": 12, "cases": 8},
-  "files": {
-    "devices": "data/devices.json",
-    "cases": "data/cases.json"
-  },
-  "endpoints": {
-    "devices": "https://craftsellergear.com/api/v1/devices",
-    "cases": "https://craftsellergear.com/api/v1/cases",
-    "calc": "https://craftsellergear.com/api/v1/calc",
-    "openapi": "https://craftsellergear.com/api/v1/openapi.json",
-    "mcp": "https://craftsellergear.com/api/mcp"
-  }
+ "title": "CraftSellerGear equipment, worked-cases and guides dataset",
+ "description": "sticker and handmade seller production economics: equipment, unit cost with labor and waste, payback vs outsourcing worked cases and published guides",
+ "keywords": [
+  "stickers",
+  "handmade sellers",
+  "unit cost",
+  "equipment payback"
+ ],
+ "license": "CC-BY-4.0",
+ "version": "2026-12-31",
+ "data_updated": "2026-12-24",
+ "records": {
+  "devices": 17,
+  "cases": 3,
+  "pages": 24,
+  "total": 44
+ },
+ "official_url": "https://craftsellergear.com/",
+ "api_url": "https://craftsellergear.com/api/v1",
+ "mcp_url": "https://craftsellergear.com/api/mcp",
+ "calculator_tool": "unit_cost",
+ "sha256": "0ee5b6b8fe68a96cf819c824a2a890db66e3e37df99f355295d84242ccb3db98",
+ "packaged": "2026-12-31"
 }
