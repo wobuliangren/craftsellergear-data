@@ -68,7 +68,7 @@
    "id": "how-much-does-it-cost-to-start-a-sticker-business",
    "url": "https://craftsellergear.com/how-much-does-it-cost-to-start-a-sticker-business",
    "title": "How much does it cost to start a sticker business? | CraftSellerGear",
-   "description": "How much to start a sticker business: outsource-first for samples and listing fees, or a $404 printer-plus-cutter envelope, plus Etsy fees and 6.7 vs 16.0 month payback.",
+   "description": "How much to start a sticker business: outsource-first for samples and listing fees, or a $434 printer-plus-cutter envelope, plus Etsy fees and 7.2 vs 17.2 month payback.",
    "lastmod": "2026-12-27",
    "source_date": "2026-12-27"
   },
@@ -191,9 +191,33 @@
    "description": "Printable vinyl needs an inkjet that feeds thick sheets straight and ink cheap enough to waste. Epson EcoTank ET-2800 ($239.99 reference) vs Canon PIXMA G3270 ($199 promo reference), checked December 2026.",
    "lastmod": "2026-12-31",
    "source_date": "2026-12-31"
+  },
+  {
+   "id": "best-shipping-label-printer-for-etsy",
+   "url": "https://craftsellergear.com/best-shipping-label-printer-for-etsy",
+   "title": "Best shipping label printer for Etsy: 4×6, thermal, and the label lock-in question | CraftSellerGear",
+   "description": "Etsy parcels need 4×6 thermal labels. Rollo Wireless X1040 ($279.99 reference) takes any direct-thermal labels; DYMO 5XL and Brother QL-1100 lock you to branded rolls. Dated prices, checked December 2026.",
+   "lastmod": "2027-01-01",
+   "source_date": "2027-01-01"
+  },
+  {
+   "id": "epson-ecotank-printer-for-stickers",
+   "url": "https://craftsellergear.com/epson-ecotank-printer-for-stickers",
+   "title": "Epson EcoTank printer for stickers: why the ET-2800 keeps winning the shortlist | CraftSellerGear",
+   "description": "The ET-2800 ($239.99 reference at Epson US, reviewed 2027-01-01) pairs 522 bottle ink rated to 7,500 color pages with a rear tray that feeds sticker sheets flat. What it does not do: make dye ink waterproof.",
+   "lastmod": "2027-01-01",
+   "source_date": "2027-01-01"
+  },
+  {
+   "id": "sticker-business-profit",
+   "url": "https://craftsellergear.com/sticker-business-profit",
+   "title": "Sticker business profit: margin per order, then the wage nobody prices | CraftSellerGear",
+   "description": "A $4 Etsy sticker keeps about $3.03 per order before labor when the buyer pays $1 shipping, about $2.03 with free shipping (fees and $0.82 letter postage checked 2026-12-30). Profit is volume times that, minus your hours.",
+   "lastmod": "2027-01-01",
+   "source_date": "2027-01-01"
   }
  ],
- "version": "2026-12-31",
+ "version": "2027-01-01",
  "site": "CraftSellerGear",
  "url": "https://craftsellergear.com/"
 }

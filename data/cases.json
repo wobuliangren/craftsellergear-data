@@ -12,18 +12,18 @@
     "minutes_per_unit": 1,
     "hourly_rate_usd": 15,
     "wear_per_unit_usd": 0.02,
-    "equipment_usd": 404,
+    "equipment_usd": 434,
     "outsource_quote_usd": 0.94,
     "payback_target_months": 12
    },
    "result": {
     "unit_cost_usd": 0.338,
-    "payback_months": 6.7,
+    "payback_months": 7.2,
     "recommendation": "Buy separate printer + cutter"
    },
    "note": "Production cost only: excludes platform fees, packaging, postage, returns, tax and design.",
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "100-per-month-2.4min",
@@ -37,18 +37,18 @@
     "minutes_per_unit": 2.4,
     "hourly_rate_usd": 15,
     "wear_per_unit_usd": 0.02,
-    "equipment_usd": 404,
+    "equipment_usd": 434,
     "outsource_quote_usd": 0.94,
     "payback_target_months": 12
    },
    "result": {
     "unit_cost_usd": 0.688,
-    "payback_months": 16.0,
+    "payback_months": 17.2,
     "recommendation": "OUTSOURCE FOR NOW — DON'T BUY YET (target 12 months)"
    },
    "note": "Labor time flips the answer; measure your real hands-on minutes before buying.",
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "quote-030-never",
@@ -62,7 +62,7 @@
     "minutes_per_unit": 1,
     "hourly_rate_usd": 15,
     "wear_per_unit_usd": 0.02,
-    "equipment_usd": 404,
+    "equipment_usd": 434,
     "outsource_quote_usd": 0.3,
     "payback_target_months": 12
    },
@@ -73,10 +73,10 @@
    },
    "note": "DIY unit cost above the quote means equipment never pays back.",
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   }
  ],
- "data_updated": "2026-12-24",
+ "data_updated": "2027-01-01",
  "site": "CraftSellerGear",
  "url": "https://craftsellergear.com/"
 }

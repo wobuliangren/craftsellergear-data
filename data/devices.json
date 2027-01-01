@@ -29,9 +29,12 @@
     "merchant": "Epson US store",
     "config": "Printer with ink bottles in box",
     "promo": false,
-    "source_date": "2026-12-18",
-    "reviewed_date": "2026-12-24",
-    "url": "https://epson.com/search?text=EcoTank+ET-2800"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://epson.com/search?text=EcoTank+ET-2800",
+    "source_publisher": "epson.com",
+    "source_type": "official",
+    "source_url": "https://epson.com/search?text=EcoTank+ET-2800"
    },
    "compatibility": [
     {
@@ -99,7 +102,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "epson-ecotank-et-3850",
@@ -180,7 +183,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "canon-pixma-ts7720",
@@ -212,7 +215,10 @@
     "promo": true,
     "source_date": "2026-12-24",
     "reviewed_date": "2026-12-24",
-    "url": "https://www.usa.canon.com/shop/p/pixma-ts7720"
+    "url": "https://www.usa.canon.com/shop/p/pixma-ts7720",
+    "source_publisher": "usa.canon.com",
+    "source_type": "official",
+    "source_url": "https://www.usa.canon.com/shop/p/pixma-ts7720"
    },
    "compatibility": [
     {
@@ -269,7 +275,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "canon-pixma-g3270",
@@ -300,9 +306,12 @@
     "merchant": "Adorama",
     "config": "Printer, black, ink set in box",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.adorama.com/canon-pixma-g3270-wireless-megatank-all-in-one-printer/p/ca5805c002"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.adorama.com/canon-pixma-g3270-wireless-megatank-all-in-one-printer/p/ca5805c002",
+    "source_publisher": "adorama.com",
+    "source_type": "retailer",
+    "source_url": "https://www.adorama.com/canon-pixma-g3270-wireless-megatank-all-in-one-printer/p/ca5805c002"
    },
    "compatibility": [
     {
@@ -359,7 +368,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "hp-smart-tank-5101",
@@ -442,7 +451,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "cricut-explore-4",
@@ -472,9 +481,12 @@
     "merchant": "Cricut",
     "config": "Certified Refurbished machine",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://cricut.com/en-us/sale/refurbished-open-box-machines/certified-refurbished-cricut-explore-4/2012871.html"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://cricut.com/en-us/sale/refurbished-open-box-machines/certified-refurbished-cricut-explore-4/2012871.html",
+    "source_publisher": "cricut.com",
+    "source_type": "official",
+    "source_url": "https://cricut.com/en-us/sale/refurbished-open-box-machines/certified-refurbished-cricut-explore-4/2012871.html"
    },
    "compatibility": [
     {
@@ -532,7 +544,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "cricut-maker-4",
@@ -562,9 +574,12 @@
     "merchant": "Cricut",
     "config": "Machine only (MSRP $399)",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://cricut.com/en-us/cutting-machines/cricut-maker/cricut-maker-4/cricut-maker-4/2011084.html"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://cricut.com/en-us/cutting-machines/cricut-maker/cricut-maker-4/cricut-maker-4/2011084.html",
+    "source_publisher": "cricut.com",
+    "source_type": "official",
+    "source_url": "https://cricut.com/en-us/cutting-machines/cricut-maker/cricut-maker-4/cricut-maker-4/2011084.html"
    },
    "compatibility": [
     {
@@ -612,7 +627,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "cricut-joy-xtra",
@@ -637,13 +652,16 @@
     "waste_notes": "Estimate (not measured): Print Then Cut area smaller than the sheet, so edge waste is structural; site yield guide quantifies layout waste"
    },
    "price": {
-    "amount_usd": 149.0,
+    "amount_usd": 179.0,
     "merchant": "Cricut",
-    "config": "Machine only, no mat in box (MSRP $179)",
-    "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://cricut.com/en-us/cutting-machines/cricut-joy-xtra/cricut-joy-xtra/2010313-base.html"
+    "config": "Machine only, no mat in box (MSRP $179; $149 promo ended)",
+    "promo": false,
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://cricut.com/en-us/cutting-machines/cricut-joy-xtra/cricut-joy-xtra/2010313-base.html",
+    "source_publisher": "cricut.com",
+    "source_type": "official",
+    "source_url": "https://cricut.com/en-us/cutting-machines/cricut-joy-xtra/cricut-joy-xtra/2010313-base.html"
    },
    "compatibility": [
     {
@@ -700,7 +718,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "silhouette-cameo-5",
@@ -731,9 +749,12 @@
     "merchant": "Silhouette America",
     "config": "Machine only, Matte Black (regular $299.99)",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.silhouetteamerica.com/silhouette-cameo5-nqt-1"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.silhouetteamerica.com/silhouette-cameo5-nqt-1",
+    "source_publisher": "silhouetteamerica.com",
+    "source_type": "official",
+    "source_url": "https://www.silhouetteamerica.com/silhouette-cameo5-nqt-1"
    },
    "compatibility": [
     {
@@ -782,7 +803,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "silhouette-portrait-4",
@@ -809,11 +830,14 @@
    "price": {
     "amount_usd": 179.99,
     "merchant": "Silhouette America",
-    "config": "Machine only, White (regular $199.99); stock conflict — see status",
+    "config": "Machine only, White (regular $199.99); in stock when checked 2027-01-01",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.silhouetteamerica.com/portrait-4"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.silhouetteamerica.com/portrait-4",
+    "source_publisher": "silhouetteamerica.com",
+    "source_type": "official",
+    "source_url": "https://www.silhouetteamerica.com/portrait-4"
    },
    "compatibility": [
     {
@@ -869,7 +893,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "brother-scanncut-sdx125e",
@@ -901,7 +925,10 @@
     "promo": false,
     "source_date": "2026-12-09",
     "reviewed_date": "2026-12-24",
-    "url": "https://theprinterreview.com/reviews/brother-scanncut-sdx125e-review"
+    "url": "https://theprinterreview.com/reviews/brother-scanncut-sdx125e-review",
+    "source_publisher": "The Printer Review",
+    "source_type": "third-party-summary",
+    "source_url": "https://theprinterreview.com/reviews/brother-scanncut-sdx125e-review"
    },
    "compatibility": [
     {
@@ -958,7 +985,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "liene-pixcut-s1",
@@ -988,9 +1015,12 @@
     "merchant": "Liene",
     "config": "Starter Kit list price; $249.99 holiday sale seen 2026-12-09",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.liene-life.com/products/pixcut-s1-photo-sticker-printer-and-cutter"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.liene-life.com/products/pixcut-s1-photo-sticker-printer-and-cutter",
+    "source_publisher": "liene-life.com",
+    "source_type": "official",
+    "source_url": "https://www.liene-life.com/products/pixcut-s1-photo-sticker-printer-and-cutter"
    },
    "compatibility": [
     {
@@ -1049,7 +1079,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "xtool-m2",
@@ -1079,9 +1109,12 @@
     "merchant": "xTool official store",
     "config": "10W Color Print & Cut Bundle; a later listing showed $749, so verify the current bundle price before budgeting",
     "promo": true,
-    "source_date": "2026-11-11",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+    "source_publisher": "xtool.com",
+    "source_type": "official",
+    "source_url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
    },
    "compatibility": [
     {
@@ -1155,7 +1188,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "dymo-labelwriter-5xl",
@@ -1186,9 +1219,12 @@
     "merchant": "Scantec",
     "config": "Printer 2112554 (list $352.46)",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.scantec.com/p/dymo-2112554"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.scantec.com/p/dymo-2112554",
+    "source_publisher": "scantec.com",
+    "source_type": "retailer",
+    "source_url": "https://www.scantec.com/p/dymo-2112554"
    },
    "compatibility": [
     {
@@ -1245,7 +1281,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "dymo-labelwriter-550",
@@ -1275,9 +1311,12 @@
     "merchant": "Scantec",
     "config": "Printer 2112552, USB (list $159.99)",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.scantec.com/p/dymo-2112552"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.scantec.com/p/dymo-2112552",
+    "source_publisher": "scantec.com",
+    "source_type": "retailer",
+    "source_url": "https://www.scantec.com/p/dymo-2112552"
    },
    "compatibility": [
     {
@@ -1334,7 +1373,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "rollo-wireless-x1040",
@@ -1366,8 +1405,11 @@
     "config": "Wireless printer with 500 4 x 6 labels included from Rollo",
     "promo": false,
     "source_date": "2026-12-23",
-    "reviewed_date": "2026-12-24",
-    "url": "https://operatoraisle.com/shipping-label-printer-holiday-cutoff/"
+    "reviewed_date": "2027-01-01",
+    "url": "https://operatoraisle.com/shipping-label-printer-holiday-cutoff/",
+    "source_publisher": "Operator Aisle",
+    "source_type": "third-party-summary",
+    "source_url": "https://operatoraisle.com/shipping-label-printer-holiday-cutoff/"
    },
    "compatibility": [
     {
@@ -1424,7 +1466,7 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "brother-ql-1100",
@@ -1455,9 +1497,12 @@
     "merchant": "ThinkEDU",
     "config": "Printer, USB (was $344.99); Brother bundle/refurb prices differ",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://thinkedu.com/collections/thermal-printers/products/brother-ql-1100-desktop-direct-thermal-printer-monochrome-label-print-usb-ql1100"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://thinkedu.com/collections/thermal-printers/products/brother-ql-1100-desktop-direct-thermal-printer-monochrome-label-print-usb-ql1100",
+    "source_publisher": "thinkedu.com",
+    "source_type": "retailer",
+    "source_url": "https://thinkedu.com/collections/thermal-printers/products/brother-ql-1100-desktop-direct-thermal-printer-monochrome-label-print-usb-ql1100"
    },
    "compatibility": [
     {
@@ -1514,10 +1559,10 @@
     }
    ],
    "url": "https://craftsellergear.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   }
  ],
- "data_updated": "2026-12-24",
+ "data_updated": "2027-01-01",
  "site": "CraftSellerGear",
  "url": "https://craftsellergear.com/"
 }
