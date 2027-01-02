@@ -8,18 +8,18 @@
   "equipment payback"
  ],
  "license": "CC-BY-4.0",
- "version": "2027-01-01",
+ "version": "2027-01-02",
  "data_updated": "2027-01-01",
  "records": {
   "devices": 17,
   "cases": 3,
-  "pages": 27,
-  "total": 47
+  "pages": 30,
+  "total": 50
  },
  "official_url": "https://craftsellergear.com/",
  "api_url": "https://craftsellergear.com/api/v1",
  "mcp_url": "https://craftsellergear.com/api/mcp",
  "calculator_tool": "unit_cost",
- "sha256": "17fe812773809e99aaab40d7ad37f6eba50f60e93839653ca44b2a515614c849",
- "packaged": "2027-01-01"
+ "sha256": "f8c14e28c9b058f10335ca4e8af68a39aab198c7520f69431cd3eec91c022667",
+ "packaged": "2027-01-02"
 }

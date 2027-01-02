@@ -4,16 +4,16 @@ Open dataset & agent skill for [craftsellergear.com](https://craftsellergear.com
 
 ## Contents
 
-- `SKILL.md` — agent skill (usage and interface pointers only; same text as https://craftsellergear.com/SKILL.md at version 2027-01-01)
+- `SKILL.md` — agent skill (usage and interface pointers only; same text as https://craftsellergear.com/SKILL.md at version 2027-01-02)
 - `data/devices.json` — 17 equipment records (snapshot; live: `GET /api/v1/devices`)
 - `data/cases.json` — 3 verified worked cases (snapshot; live: `GET /api/v1/cases`)
-- `data/pages.json` — 27 published page records from the site sitemap
+- `data/pages.json` — 30 published page records from the site sitemap
 - `data/manifest.json` — version, record counts, data date and live API endpoints
 - `scripts/update.py` — refresh the device/case snapshots from the live API
 
 ## Dataset (live API, free, no key required)
 
-- Version 2027-01-01; equipment/case data date 2027-01-01; 47 records in total
+- Version 2027-01-02; equipment/case data date 2027-01-01; 50 records in total
 - Devices (17): https://craftsellergear.com/api/v1/devices
 - Worked cases (3): https://craftsellergear.com/api/v1/cases
 - Calculator tool `unit_cost`: https://craftsellergear.com/api/v1/calc (see https://craftsellergear.com/api/v1 for the current parameter schema)

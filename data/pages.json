@@ -215,9 +215,33 @@
    "description": "A $4 Etsy sticker keeps about $3.03 per order before labor when the buyer pays $1 shipping, about $2.03 with free shipping (fees and $0.82 letter postage checked 2026-12-30). Profit is volume times that, minus your hours.",
    "lastmod": "2027-01-01",
    "source_date": "2027-01-01"
+  },
+  {
+   "id": "profit-on-1000-stickers",
+   "url": "https://craftsellergear.com/profit-on-1000-stickers",
+   "title": "Profit on 1,000 stickers: the volume where the wage shows up | CraftSellerGear",
+   "description": "At $4 with $1 shipping charged, our worked example keeps about $3.03 per single-sticker order before labor — $3,030 across 1,000 orders, or about $2,030 with free shipping. Labor, packs and equipment decide what you actually keep.",
+   "lastmod": "2027-01-02",
+   "source_date": "2027-01-02"
+  },
+  {
+   "id": "sticker-business-first-month-costs",
+   "url": "https://craftsellergear.com/sticker-business-first-month-costs",
+   "title": "Sticker business first month costs: a checklist with the float included | CraftSellerGear",
+   "description": "First month, itemized: $0.20 per Etsy listing, samples before equipment, about $434 only if you buy printer plus cutter, plus packaging, postage float and waste. The outsource-first month can stay under the cost of one machine.",
+   "lastmod": "2027-01-02",
+   "source_date": "2027-01-02"
+  },
+  {
+   "id": "how-to-laminate-stickers",
+   "url": "https://craftsellergear.com/how-to-laminate-stickers",
+   "title": "How to laminate stickers: seal the sheet before you cut, step by step | CraftSellerGear",
+   "description": "Cold laminate applied to the printed sheet before cutting seals the face in one pass. In our worked example laminate adds about $0.088 per sticker, taking unit cost from about $0.068 to about $0.156 excluding ink.",
+   "lastmod": "2027-01-02",
+   "source_date": "2027-01-02"
   }
  ],
- "version": "2027-01-01",
+ "version": "2027-01-02",
  "site": "CraftSellerGear",
  "url": "https://craftsellergear.com/"
 }
